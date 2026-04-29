@@ -1,0 +1,11 @@
+rank,team,short_name,matches,wins,losses,nrr,points,points_rate,current_win_rate,nrr_score,rank_score,official_source
+1,Punjab Kings,PBKS,8,6,1,1.043,13,0.8125,0.75,0.7394,1.0,https://www.iplt20.com/points-table/men
+2,Royal Challengers Bangalore,RCB,8,6,2,1.919,12,0.75,0.75,0.872,0.9,https://www.iplt20.com/points-table/men
+3,Rajasthan Royals,RR,9,6,3,0.617,12,0.6667,0.6667,0.6495,0.8,https://www.iplt20.com/points-table/men
+4,Sunrisers Hyderabad,SRH,8,5,3,0.815,10,0.625,0.625,0.6932,0.7,https://www.iplt20.com/points-table/men
+5,Gujarat Titans,GT,8,4,4,-0.475,8,0.5,0.5,0.3834,0.6,https://www.iplt20.com/points-table/men
+6,Chennai Super Kings,CSK,8,3,5,-0.121,6,0.375,0.375,0.4698,0.5,https://www.iplt20.com/points-table/men
+7,Delhi Capitals,DC,8,3,5,-1.06,6,0.375,0.375,0.2573,0.4,https://www.iplt20.com/points-table/men
+8,Kolkata Knight Riders,KKR,8,2,5,-0.751,5,0.3125,0.25,0.3206,0.3,https://www.iplt20.com/points-table/men
+9,Mumbai Indians,MI,7,2,5,-0.736,4,0.2857,0.2857,0.3239,0.2,https://www.iplt20.com/points-table/men
+10,Lucknow Super Giants,LSG,8,2,6,-1.106,4,0.25,0.25,0.2486,0.1,https://www.iplt20.com/points-table/men
