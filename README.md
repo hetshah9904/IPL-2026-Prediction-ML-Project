@@ -8,7 +8,6 @@ This project turns the supplied ball-by-ball IPL CSV into a complete ML delivera
 - Model metrics with accuracy and R2 score
 - `joblib` and `pickle` model artifacts
 - Interactive Streamlit dashboard
-- PowerBI-ready CSV tables and an Excel dashboard workbook
 - Reproducible Jupyter notebook
 - Current 2026 points-table adjustment using points, rank, wins/losses, and NRR
 
